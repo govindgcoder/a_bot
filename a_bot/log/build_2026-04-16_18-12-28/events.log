@@ -1,0 +1,80 @@
+[0.000000] (-) TimerEvent: {}
+[0.001634] (a_bot) JobQueued: {'identifier': 'a_bot', 'dependencies': OrderedDict()}
+[0.001733] (a_bot) JobStarted: {'identifier': 'a_bot'}
+[0.099686] (-) TimerEvent: {}
+[0.200492] (-) TimerEvent: {}
+[0.300977] (-) TimerEvent: {}
+[0.401585] (-) TimerEvent: {}
+[0.502426] (-) TimerEvent: {}
+[0.603077] (-) TimerEvent: {}
+[0.703701] (-) TimerEvent: {}
+[0.804533] (-) TimerEvent: {}
+[0.905486] (-) TimerEvent: {}
+[1.006300] (-) TimerEvent: {}
+[1.107184] (-) TimerEvent: {}
+[1.207647] (-) TimerEvent: {}
+[1.308113] (-) TimerEvent: {}
+[1.408639] (-) TimerEvent: {}
+[1.509304] (-) TimerEvent: {}
+[1.609872] (-) TimerEvent: {}
+[1.710843] (-) TimerEvent: {}
+[1.811695] (-) TimerEvent: {}
+[1.912612] (-) TimerEvent: {}
+[2.013331] (-) TimerEvent: {}
+[2.113793] (-) TimerEvent: {}
+[2.214261] (-) TimerEvent: {}
+[2.314790] (-) TimerEvent: {}
+[2.415334] (-) TimerEvent: {}
+[2.516019] (-) TimerEvent: {}
+[2.616530] (-) TimerEvent: {}
+[2.654800] (a_bot) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', 'build/a_bot', 'build', '--build-base', '/home/govind/dev_ws/src/a_bot/build/a_bot/build', 'install', '--record', '/home/govind/dev_ws/src/a_bot/build/a_bot/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/govind/dev_ws/src/a_bot', 'env': {'USER': 'govind', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'NVIM': '/run/user/1000//nvim.7751.0', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'NVIM_LOG_FILE': '/home/govind/.local/state/nvim/log', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'SHLVL': '2', 'HOME': '/home/govind', 'OLDPWD': '/home/govind/dev_ws/src/a_bot/description', 'NVM_BIN': '/home/govind/.nvm/versions/node/v24.14.1/bin', 'TERM_PROGRAM_VERSION': '20240203-110809-5046fc22', 'NVM_INC': '/home/govind/.nvm/versions/node/v24.14.1/include/node', 'ROS_PYTHON_VERSION': '3', 'FNM_ARCH': 'x64', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'WSL_DISTRO_NAME': 'Ubuntu', 'NVM_DIR': '/home/govind/.nvm', 'ROS_DISTRO': 'jazzy', 'WAYLAND_DISPLAY': 'wayland-0', 'FNM_VERSION_FILE_STRATEGY': 'local', 'FNM_LOGLEVEL': 'info', 'LOGNAME': 'govind', 'WSL_INTEROP': '/run/WSL/6799_interop', '_': '/usr/bin/colcon', 'FNM_NODE_DIST_MIRROR': 'https://nodejs.org/dist', 'NAME': 'LOQ15', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/home/govind/.opencode/bin:/run/user/1000/fnm_multishells/7946_1776362692654/bin:/home/govind/.local/share/fnm:/run/user/1000/fnm_multishells/7939_1776362692554/bin:/home/govind/.local/share/fnm:/home/govind/.local/bin:/home/govind/.local/share/nvim/mason/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/govind/.nvm/versions/node/v24.14.1/bin:/home/govind/.opencode/bin:/run/user/1000/fnm_multishells/6829_1776361684397/bin:/home/govind/.local/share/fnm:/run/user/1000/fnm_multishells/6822_1776361684261/bin:/home/govind/.local/share/fnm:/home/govind/.local/bin:/home/govind/.cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/nodejs/:/Docker/host/bin:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Users/govind/AppData/Local/Muse Hub/lib:/mnt/c/Program Files/WezTerm:/mnt/c/Program Files/usbipd-win/:/mnt/c/Program Files/MySQL/MySQL Shell 8.0/bin/:/mnt/c/Users/govind/.local/bin:/mnt/c/Users/govind/.cargo/bin:/mnt/c/Users/govind/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/govind/AppData/Roaming/npm:/mnt/c/Users/govind/Flutter/flutter/bin:/mnt/c/Users/govind/AppData/Local/Android/Sdk/platform-tools:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/govind/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/Scripts:/mnt/c/Users/govind/AppData/Local/Programs/Ollama:/mnt/c/Program Files/Neovim/bin/:/mnt/c/Users/govind/AppData/Local/Programs/Zed/bin:/mnt/c/Program Files/Java/jdk-21/bin:/mnt/c/Gradle/gradle-9.2.1/bin:/mnt/c/Users/govind/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/site-packages:/mnt/c/Users/govind/AppData/Local/Microsoft/WinGet/Links:/mnt/c/Users/govind/AppData/Local/Pandoc/:/mnt/c/Program Files (x86)/Nmap:/mnt/c/Users/govind/AppData/Local/Muse Hub/lib:/mnt/c/Program Files/MySQL/MySQL Server 8.0/bin:/mnt/c/Users/govind/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin:/home/govind/flutter/bin:/home/govind/.cargo/bin:/home/govind/Android/Sdk/emulator:/home/govind/Android/Sdk/platform-tools:/home/govind/Android/Sdk/cmdline-tools/latest/bin:/home/govind/flutter/bin:/home/govind/.cargo/bin:/home/govind/Android/Sdk/emulator:/home/govind/Android/Sdk/platform-tools:/home/govind/Android/Sdk/cmdline-tools/latest/bin', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'FNM_DIR': '/home/govind/.local/share/fnm', 'SDKMAN_DIR': '/home/govind/.sdkman', 'TERM_PROGRAM': 'WezTerm', 'FNM_RESOLVE_ENGINES': 'true', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/usr/bin/zsh', 'MYVIMRC': '/home/govind/.config/nvim/init.lua', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'JAVA_HOME': '/usr/lib/jvm/java-17-openjdk-amd64', 'FNM_MULTISHELL_PATH': '/run/user/1000/fnm_multishells/7946_1776362692654', 'PWD': '/home/govind/dev_ws/src/a_bot/build/a_bot', 'NVM_CD_FLAGS': '-q', 'ANDROID_HOME': '/home/govind/Android/Sdk', 'PYTHONPATH': '/home/govind/dev_ws/src/a_bot/build/a_bot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/govind/dev_ws/src/a_bot/install/a_bot/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'FNM_COREPACK_ENABLED': 'false', 'COLCON': '1', 'MANPATH': '/home/govind/.nvm/versions/node/v24.14.1/share/man:/home/govind/.antidote/man:', 'HOSTTYPE': 'x86_64', 'WSL2_GUI_APPS_ENABLED': '1', 'WSLENV': 'TERM:COLORTERM:TERM_PROGRAM:TERM_PROGRAM_VERSION', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[2.716579] (-) TimerEvent: {}
+[2.817038] (-) TimerEvent: {}
+[2.917830] (-) TimerEvent: {}
+[3.018245] (-) TimerEvent: {}
+[3.118705] (-) TimerEvent: {}
+[3.187806] (a_bot) StdoutLine: {'line': b'running egg_info\n'}
+[3.188504] (a_bot) StdoutLine: {'line': b'creating build/a_bot/a_bot.egg-info\n'}
+[3.218868] (-) TimerEvent: {}
+[3.230182] (a_bot) StdoutLine: {'line': b'writing build/a_bot/a_bot.egg-info/PKG-INFO\n'}
+[3.231076] (a_bot) StdoutLine: {'line': b'writing dependency_links to build/a_bot/a_bot.egg-info/dependency_links.txt\n'}
+[3.231573] (a_bot) StdoutLine: {'line': b'writing requirements to build/a_bot/a_bot.egg-info/requires.txt\n'}
+[3.231729] (a_bot) StdoutLine: {'line': b'writing top-level names to build/a_bot/a_bot.egg-info/top_level.txt\n'}
+[3.232353] (a_bot) StdoutLine: {'line': b"writing manifest file 'build/a_bot/a_bot.egg-info/SOURCES.txt'\n"}
+[3.319012] (-) TimerEvent: {}
+[3.344132] (a_bot) StdoutLine: {'line': b"reading manifest file 'build/a_bot/a_bot.egg-info/SOURCES.txt'\n"}
+[3.345152] (a_bot) StdoutLine: {'line': b"writing manifest file 'build/a_bot/a_bot.egg-info/SOURCES.txt'\n"}
+[3.376044] (a_bot) StdoutLine: {'line': b'running build\n'}
+[3.376327] (a_bot) StdoutLine: {'line': b'running build_py\n'}
+[3.376689] (a_bot) StdoutLine: {'line': b'creating /home/govind/dev_ws/src/a_bot/build/a_bot/build\n'}
+[3.378005] (a_bot) StdoutLine: {'line': b'creating /home/govind/dev_ws/src/a_bot/build/a_bot/build/lib\n'}
+[3.378827] (a_bot) StdoutLine: {'line': b'creating /home/govind/dev_ws/src/a_bot/build/a_bot/build/lib/a_bot\n'}
+[3.379729] (a_bot) StdoutLine: {'line': b'copying a_bot/__init__.py -> /home/govind/dev_ws/src/a_bot/build/a_bot/build/lib/a_bot\n'}
+[3.381420] (a_bot) StdoutLine: {'line': b'running install\n'}
+[3.391101] (a_bot) StdoutLine: {'line': b'running install_lib\n'}
+[3.419158] (-) TimerEvent: {}
+[3.428717] (a_bot) StdoutLine: {'line': b'creating /home/govind/dev_ws/src/a_bot/install/a_bot/lib/python3.12/site-packages/a_bot\n'}
+[3.429852] (a_bot) StdoutLine: {'line': b'copying /home/govind/dev_ws/src/a_bot/build/a_bot/build/lib/a_bot/__init__.py -> /home/govind/dev_ws/src/a_bot/install/a_bot/lib/python3.12/site-packages/a_bot\n'}
+[3.430777] (a_bot) StdoutLine: {'line': b'byte-compiling /home/govind/dev_ws/src/a_bot/install/a_bot/lib/python3.12/site-packages/a_bot/__init__.py to __init__.cpython-312.pyc\n'}
+[3.431831] (a_bot) StdoutLine: {'line': b'running install_data\n'}
+[3.432205] (a_bot) StdoutLine: {'line': b'creating /home/govind/dev_ws/src/a_bot/install/a_bot/share/ament_index\n'}
+[3.432889] (a_bot) StdoutLine: {'line': b'creating /home/govind/dev_ws/src/a_bot/install/a_bot/share/ament_index/resource_index\n'}
+[3.433675] (a_bot) StdoutLine: {'line': b'creating /home/govind/dev_ws/src/a_bot/install/a_bot/share/ament_index/resource_index/packages\n'}
+[3.434647] (a_bot) StdoutLine: {'line': b'copying resource/a_bot -> /home/govind/dev_ws/src/a_bot/install/a_bot/share/ament_index/resource_index/packages\n'}
+[3.465823] (a_bot) StdoutLine: {'line': b'copying package.xml -> /home/govind/dev_ws/src/a_bot/install/a_bot/share/a_bot\n'}
+[3.466368] (a_bot) StdoutLine: {'line': b'creating /home/govind/dev_ws/src/a_bot/install/a_bot/share/a_bot/launch\n'}
+[3.467263] (a_bot) StdoutLine: {'line': b'creating /home/govind/dev_ws/src/a_bot/install/a_bot/share/a_bot/description\n'}
+[3.468143] (a_bot) StdoutLine: {'line': b'copying description/robot_core.xacro -> /home/govind/dev_ws/src/a_bot/install/a_bot/share/a_bot/description\n'}
+[3.469420] (a_bot) StdoutLine: {'line': b'creating /home/govind/dev_ws/src/a_bot/install/a_bot/share/a_bot/worlds\n'}
+[3.470497] (a_bot) StdoutLine: {'line': b'running install_egg_info\n'}
+[3.518649] (a_bot) StdoutLine: {'line': b'Copying build/a_bot/a_bot.egg-info to /home/govind/dev_ws/src/a_bot/install/a_bot/lib/python3.12/site-packages/a_bot-0.0.0-py3.12.egg-info\n'}
+[3.519285] (-) TimerEvent: {}
+[3.521616] (a_bot) StdoutLine: {'line': b'running install_scripts\n'}
+[3.619485] (-) TimerEvent: {}
+[3.719959] (-) TimerEvent: {}
+[3.820503] (-) TimerEvent: {}
+[3.845603] (a_bot) StdoutLine: {'line': b"writing list of installed files to '/home/govind/dev_ws/src/a_bot/build/a_bot/install.log'\n"}
+[3.920399] (a_bot) CommandEnded: {'returncode': 0}
+[3.920894] (-) TimerEvent: {}
+[3.982330] (a_bot) JobEnded: {'identifier': 'a_bot', 'rc': 0}
+[3.985359] (-) EventReactorShutdown: {}
